@@ -1,9 +1,22 @@
-# Claveles
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OptQC-Corp/claveles/main/docs/source/_static/logo/claveles-logo-dark.svg">
+    <img alt="Claveles" src="https://raw.githubusercontent.com/OptQC-Corp/claveles/main/docs/source/_static/logo/claveles-logo-light.svg" width="360">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/claveles/"><img alt="PyPI" src="https://img.shields.io/pypi/v/claveles"></a>
+  <a href="https://pypi.org/project/claveles-core/"><img alt="Python versions" src="https://img.shields.io/pypi/pyversions/claveles-core"></a>
+  <a href="https://github.com/OptQC-Corp/claveles/actions/workflows/test.yml"><img alt="Test" src="https://github.com/OptQC-Corp/claveles/actions/workflows/test.yml/badge.svg"></a>
+  <a href="https://optqc-corp.github.io/claveles/"><img alt="Docs" src="https://img.shields.io/badge/docs-optqc--corp.github.io-1D2088"></a>
+  <a href="https://github.com/OptQC-Corp/claveles/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-1D2088"></a>
+</p>
 
 **Claveles is a software development kit for continuous-variable quantum computers.**
 It helps you design quantum circuits, simulate the dynamics, and execute programs on real hardware.
 
-> Looking for end‑user docs? See the user guide at [docs/source/index.md](docs/source/index.md).
+**[Documentation](https://optqc-corp.github.io/claveles/)** | [Quickstart](https://optqc-corp.github.io/claveles/quickstart.html) | [Demo notebooks](https://github.com/OptQC-Corp/claveles-notebooks) | [API reference](https://optqc-corp.github.io/claveles/reference/modules.html)
 
 ## Packages
 
@@ -82,7 +95,7 @@ c.Q(0) | std.MeasureHomodyne(phi=pi / 2)        # Measure qumode 0 (homodyne)
 print(c)
 ```
 
-See the user docs for details: [docs/source/index.md](docs/source/index.md).
+See the [documentation](https://optqc-corp.github.io/claveles/) for details, and [claveles-notebooks](https://github.com/OptQC-Corp/claveles-notebooks) for demo notebooks.
 
 ## Tests
 
@@ -148,7 +161,6 @@ The generated files are written to `../src/claveles/pb/` (relative to `codegen/`
 ```text
 ├── codegen/
 ├── docs/
-├── examples/
 ├── meta/
 ├── proto/
 ├── src/
@@ -193,6 +205,6 @@ Claveles is **free** and **open-source** software, released under the Apache Lic
 
 Note that `claveles-simulator` (installed by default as part of the `claveles` meta-package) is hosted as a separate project on PyPI and released under its own proprietary license.
 
-This package includes a fork of [MQC3](https://github.com/HidehiroYonezawa/mqc3), originally developed by RIKEN and licensed under the MIT License. See [NOTICE.md](NOTICE.md) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+This package includes a fork of [MQC3](https://github.com/HidehiroYonezawa/mqc3), originally developed by RIKEN and licensed under the MIT License. See [NOTICE](NOTICE) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 
 Required attributions for algorithms derived from external libraries are documented in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
